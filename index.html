@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <div class="Marrakech"></div>
+    <script>
+            const users = [
+  { id: 1, name: "Kamal", age: 22, city: "Marrakech", score: 45 },
+  { id: 2, name: "Sami", age: 30, city: "Rabat", score: 72 },
+  { id: 3, name: "Issam", age: 28, city: "Marrakech", score: 60 },
+  { id: 4, name: "Oualid", age: 19, city: "Agadir", score: 33 },
+  { id: 5, name: "Hassan", age: 33, city: "Casablanca", score: 80 },
+];
+
+const sup50 = users.filter(a=>a.score>50);
+
+
+
+
+const compar = users.sort((a,b)=>b.score-a.score)
+for(let i=0 ; i<3 ;i++){
+    console.log(compar[i])
+}
+const citys = users.filter(a=>a.city==='Marrakech');
+console.log(citys);
+ const user = document.querySelector('.Marrakech');
+  
+function ajout (){
+    for(let i=0 ;  i<citys.length ;i++){
+        user.innerHTML=`
+                 <ul id="user-list">${citys}</ul>
+        `
+    }
+}
+ajout();
+    </script>
+
+
+</body>
+</html>
